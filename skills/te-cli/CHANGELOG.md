@@ -2,6 +2,15 @@
 
 All notable changes to the `te-cli` skill are documented in this file.
 
+## [0.5.1] - 2026-12-16
+
+Aligns the skill with CLI 0.8.2.2.
+
+### Changed
+
+- Preview cutoff moved to 2027-02-28 in SKILL.md, README and references.
+- Plugin manifests bumped to 0.5.1.
+
 ## [0.5.0] - 2026-10-27
 
 Aligns the skill with CLI 0.8.0: a new `te schemacheck` command, three retired `--save` spellings, and TE2 compatibility mode changes.

@@ -1,4 +1,4 @@
-# Tabular Editor CLI (te)
+# Tabular Editor CLI (te)assadffds
 
 > [!NOTE]
 > 📢 **Read the [announcement blog post](https://tabulareditor.com/blog/introducing-the-tabular-editor-cli-limited-public-preview)** to learn what the CLI is, why we built it, and how to get started.
